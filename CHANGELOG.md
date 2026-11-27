@@ -1,5 +1,19 @@
 # Sürüm notları
 
+## v1.3.0 — 2026-11-27
+
+deity's SBC Solver for FC Web App — v1.3.0
+
+## Yenilikler
+- Kulübümle neyi yapabilirim?: Kulüp sekmesinde "SBC'leri tara" ile açık bütün kadro SBC'leri kulübünle çözülür,
+  en ucuza yapılabilenler listelenir. Her satıra tıklayınca kullanılacak kadro görünür. Kadrolara dokunulmaz, hak düşmez.
+- İngilizce dil seçeneği: Ayarlar → Görünüm → Dil / Language.
+- Üyelik süresi uyarısı: süreli kodlarda bitişe 3 gün kala panelde uyarı çıkar; Lisans kartında kalan süre görünür.
+- Üyelik sona erdiğinde (süresi doldu, iptal edildi ya da cihaz koddan çıkarıldı) panel nedenini söyler.
+
+## Notlar
+- Tarama, SBC listesini okumak için EA'ya aralıklı istekler gönderir ve 1–2 dakika sürebilir; istediğin an durdurabilirsin.
+
 ## v1.2.1 — 2026-11-27
 
 Lisans yönetiminde düzeltmeler ve yeni lisans yönetim sistemi iyileştirmeleri.
