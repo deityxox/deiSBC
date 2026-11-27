@@ -1,5 +1,9 @@
 # Sürüm notları
 
+## v1.2.1 — 2026-11-27
+
+Lisans yönetiminde düzeltmeler ve yeni lisans yönetim sistemi iyileştirmeleri.
+
 ## v1.2.0 — 2026-11-27
 
 deity's SBC Solver for FC Web App — v1.2.0
