@@ -1,0 +1,63 @@
+# Sürüm notları
+
+## v1.1.1 — 2026-11-27
+
+deity's SBC Solver for FC Web App — v1.1.1
+
+EA SPORTS FC Ultimate Team Web App için Chrome eklentisi. Açık SBC'yi kulübündeki oyunculardan en ucuz şekilde çözer.
+
+## SBC çözme
+- Tek tıkla çöz (Alt+S): takım reytingi (min / maks / tam), toplam ve oyuncu başı kimya, lig / ulus / kulüp sayısı,
+  aynı lig / ulus / kulüp, nadirlik / TOTW, kalite (bronz / gümüş / altın), OVR şartları
+- Çöz ve Gönder; isteğe bağlı otomatik gönderim ve onay penceresi
+- En ucuz kadro: FUT.GG fiyatlarıyla gerçek coin maliyeti en aza indirilir; kesin reyting optimizasyonu
+  (kaleci farkında) + gelişmiş arama
+- Takas edilemez ve kopya/depo kartlar önce harcanır; az bulunan lig/ulus/kulüp kartları saklanır,
+  gereksiz yüksek reyting harcanmaz
+- Kimya FC kurallarıyla hesaplanır (Icon/Hero bonusları dahil); kaleye kaleci yerleştirilir
+- 📌 Kilitle: seçtiğin oyuncu slotunda sabit kalır · ↻ Başka çözüm: önceki oyuncuları kullanmayan alternatif
+- Toplu çözüm: tekrarlanabilir SBC'leri N kez çöz + gönder (rastgele bekleme ile)
+- Tüm seti çöz: setteki tamamlanmamış görevleri sırayla çözüp gönderir
+- 🧹 Kadroyu temizle: kilitli slotlara dokunmadan oyuncuları kaldırır
+- Çözümsüzse teşhis: hangi şartın neden sağlanamadığını söyler
+- 🛒 Satın alma listesi: eksik oyuncuları ve tahmini maliyeti gösterir
+
+## FUT.GG entegrasyonu
+- FUT.GG çözümünü aktar: SBC'nin FUT.GG'deki en ucuz çözümünü getirir; kulübünde olan kartları kendi kopyanla,
+  olmayanları doğru kart türünde konsept kart olarak yerleştirir
+- Kart üstü fiyat: Web App'teki her kartta GG + coin + FUT.GG fiyatı; altta Satılabilir / 🔒 Satılamaz
+- PC / konsol fiyatı seçilebilir. EA transfer pazarına hiçbir istek gönderilmez.
+
+## One-Click (puanlı) SBC'ler
+- Hedef puana ulaşan en ucuz kart setini bulur ve EA ekranında seçer
+- Uygun kartları EA'nın kendi aramasıyla (kulüp + depo) toplar
+- Mevcut seçimi korur, yalnızca kalan puanı doldurur; seçimden sonra EA puanını doğrular, tutmazsa geri alır
+- Hedefe ulaşılamıyorsa kısmi seçim önerir ("X puan eksik kalır")
+- EA'nın One-Click ekranına "⚡ En ucuz kartları seç" düğmesi eklenir (panel kapalıyken de çalışır)
+
+## Oyuncu havuzu ve korumalar
+- Korunanlar: aktif kadro, favoriler, başka SBC kadrosundaki kartlar, özel kartlar (şart istemedikçe), Evolution,
+  Icon/Hero, akademi ve kiralık kartlar
+- Kart türleri: bronz / gümüş / altın / nadir / sıradan / TOTW ayrı ayrı açılıp kapatılabilir
+- Atanmamış kartları kullan · yalnızca SBC deposu · yalnızca kopyalar · yalnızca takas edilemezler
+- Reyting alt/üst sınırı; hariç ligler, uluslar ve korunan oyuncular (aranabilir seçim listeleri)
+- Bu SBC'ye özel ayarlar: her SBC için kendi kart türü / koruma / reyting ayarları
+
+## Arayüz
+- Chrome kenar çubuğunda açılan panel (istenirse sayfa içi panel); sade, modern koyu tema
+- Kısayollar: Alt+S çöz · Alt+X paneli aç
+- Kulüp analizi: reyting dağılımı, kopya sayısı, tahmini kulüp değeri
+- Geçmiş: tamamlanan SBC'ler ve harcanan değer; kayda tıklayınca kadronun içeriği görünür
+- EA üst başlığını gizleme seçeneği (ekrana yer açar)
+- Bağlantı teşhisi: Web App güncellemesinden sonra neyin değiştiğini gösterir, rapor kopyalanabilir
+
+## Güvenlik ve kararlılık
+- EA "meşgul / hız sınırı" yanıtı verirse beklenip tekrar denenir; gönderimler arasında bekleme süresi bırakılır
+
+## Kurulum ve güncelleme
+- Tek komutla kurulum (PowerShell): eklenti %LOCALAPPDATA%\deiSBC klasörüne kurulur
+- Panelde "⬇ Güncelle": yeni sürüm tek tıkla indirilip kurulur, eklenti ve Web App sekmesi kendiliğinden yenilenir
+- Ayarlar ve geçmiş güncellemelerde korunur; sürüm kontrolü 6 saatte bir (Ayarlar → Sürüm ile hemen de yapılabilir)
+
+Uyarı: EA'nın kullanım koşulları otomasyonu yasaklar. Toplu çözüm ve otomatik gönderimi ölçülü kullanın.
+
