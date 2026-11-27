@@ -1,5 +1,17 @@
 # Sürüm notları
 
+## v1.1.3 — 2026-11-27
+
+deity's SBC Solver for FC Web App — v1.1.3
+
+## Yenilikler
+- "Yenilikler" penceresi: Web App açıldığında, kurulu sürümün notları ekranda bir pencerede gösterilir.
+  Her sürüm için bir kez çıkar; Tamam, pencere dışına tıklama ya da Esc ile kapanır.
+
+## Düzeltmeler
+- Kurulum komutundaki (irm … | iex) bozuk Türkçe karakterler düzeltildi: kurulum ve güncelleme mesajları artık
+  Windows PowerShell'de doğru görünür.
+
 ## v1.1.2 — 2026-11-27
 
 deity's SBC Solver 1.1.2
