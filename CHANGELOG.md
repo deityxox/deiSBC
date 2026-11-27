@@ -1,5 +1,9 @@
 # Sürüm notları
 
+## v1.3.1 — 2026-11-27
+
+Fix scan sbc system.
+
 ## v1.3.0 — 2026-11-27
 
 deity's SBC Solver for FC Web App — v1.3.0
