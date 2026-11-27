@@ -1,5 +1,24 @@
 # Sürüm notları
 
+## v1.2.0 — 2026-11-27
+
+deity's SBC Solver for FC Web App — v1.2.0
+
+## Yenilikler
+- Üyelik sistemi: üç seviye, günlük SBC çözme hakkı
+  - Free: günde 10 çözüm (kod gerekmez)
+  - Premium: günde 100 çözüm
+  - Elite: günde 200 çözüm
+- Haklar her gün Türkiye saatiyle 18:00'de yenilenir.
+- Yalnızca başarılı çözümler hak düşer (normal çözüm, One-Click ve FUT.GG aktarımı); çözüm bulunamazsa hak gitmez.
+- Ayarlar → Lisans: üyelik kodunu girip etkinleştir, bugün kalan hakkı ve yenilenme saatini gör.
+- Panel başlığında kalan hak göstergesi (ör. "Premium · 87/100"); azalınca turuncu, bitince kırmızı olur.
+- Bir üyelik kodu en fazla 2 cihazda kullanılabilir; "Bu cihazdan kaldır" ile başka bir cihaza taşınabilir.
+
+## Notlar
+- Hak bittiğinde çözme düğmeleri bir sonraki 18:00'e kadar çalışmaz; ekranda ne zaman yenileneceği yazar.
+- Üyelik kontrolü için yalnızca rastgele bir cihaz kimliği ve girdiğin kod gönderilir.
+
 ## v1.1.3 — 2026-11-27
 
 deity's SBC Solver for FC Web App — v1.1.3
