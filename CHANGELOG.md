@@ -1,5 +1,14 @@
 # Sürüm notları
 
+## v1.3.2 — 2026-11-27
+
+deity's SBC Solver for FC Web App — v1.3.2
+
+## Yenilikler
+- İngilizce dil seçeneği: Ayarlar → Görünüm → Dil / Language.
+- Üyelik süresi uyarısı: süreli kodlarda bitişe 3 gün kala panelde uyarı çıkar; Lisans kartında kalan süre görünür.
+- Üyelik sona erdiğinde (süresi doldu, iptal edildi ya da cihaz koddan çıkarıldı) panel nedenini söyler.
+
 ## v1.3.1 — 2026-11-27
 
 Fix scan sbc system.
