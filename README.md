@@ -3,7 +3,7 @@
 EA SPORTS FC Ultimate Team Web App için Chrome eklentisi: açık SBC'yi kulübündeki oyunculardan **en ucuz şekilde** çözer,
 One-Click SBC'lerde en ucuz kartları seçer, FUT.GG çözümünü aktarır.
 
-Son sürüm: **1.3.2** · [Sürüm notları](CHANGELOG.md) · [Tüm sürümler](https://github.com/deityxox/deiSBC/releases)
+Son sürüm: **1.9.0** · [Sürüm notları](CHANGELOG.md) · [Tüm sürümler](https://github.com/deityxox/deiSBC/releases)
 
 ## Kurulum (Windows, bir kez)
 1. **PowerShell**'i açın (Başlat → "PowerShell") ve şu satırı yapıştırıp Enter'a basın:
@@ -24,7 +24,7 @@ Web App sekmesi kendiliğinden yenilenir. Ayarlarınız ve geçmişiniz korunur.
 Düğme "Güncelleyici kurulu değil" derse kurulum komutunu (1. adım) bir kez daha çalıştırın.
 
 ## Kullanım
-- **Alt+S**: açık SBC'yi çözer · **Alt+X**: paneli açar
+- **Alt+S**: açık SBC'yi çözer · **Alt+X**: paneli açar · **Alt+G**: FUT Galeri (galeri setleri, notlar, token planlayıcı)
 - **Ayarlar**: korunacak oyuncular/ligler, kart türleri, fiyat platformu (PC/konsol) ve daha fazlası
 - Fiyatlar FUT.GG'den okunur; EA transfer pazarına hiçbir istek gönderilmez.
 
