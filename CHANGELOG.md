@@ -1,5 +1,41 @@
 # Sürüm notları
 
+## v2.0.0 — 2026-12-02
+
+deity's SBC Solver for FC Web App — v2.0.0 · Büyük güncelleme
+
+## Yeni: FUT Galeri — Galeri Yardımcısı
+Eklentiye FUT Galeri için eksiksiz bir yardımcı geldi. Galeri setlerini takip et, notunu planla, eksik kartları en ucuza tamamla.
+Galeri Yardımcısı yeni Elite Gallery paketine özeldir (aşağıya bak).
+- Yüzen pencere: panelin başlığındaki "Galeri" düğmesi ya da Alt+G ile Web App'in üzerinde açılır.
+  Başlıktan sürükle, sağ alt köşeden boyutlandır, başlığa çift tıkla tam boy yap; Esc ya da ✕ ile kapat.
+  Konumu ve boyutu hatırlanır; "Ayrı sekmede aç" ile tam sekmede de kullanabilirsin.
+- 198 galeri seti: lig ve nadirlik sekmeleri, set puanı, D·C·B·A·S notları ve kazanılacak token sayısı.
+- Genel sekmesi: en ucuz sonraki token, tamamlanmaya en yakın setler, bütçenle en çok token.
+- İki çözücü: fut.gg'nin önerdiği dizilim ya da sendeki kartları bedava sayan Galeri Yardımcısı çözümü; ikisinin maliyeti yan yana.
+- Token planlayıcı: hedef token ya da bütçeye göre en ucuz plan.
+- Çoklu seçim ve "Sırayla al": seçtiğin setleri eşitleyip ulaşılabilir en yüksek notla tamamlar.
+- Eksik kartları alma: kart başı fiyat sınırı, toplam bütçe, coin ve transfer listesi kontrolüyle.
+- Son alımlar: galeriden alınan son 200 kart, ödenen ve fut.gg fiyatıyla.
+- Transfer pazarında galeride zaten toplanmış kartlara "✓ Galeride" rozeti.
+- Set kataloğu her gün fut.gg'den kendiliğinden güncellenir.
+- Panelle aynı sade koyu tema; Ayarlar → Dil seçimi galeriyi de Türkçe / İngilizce yapar.
+
+## Yeni paket: Elite Gallery
+- FUT Galeri Yardımcısı + günde 200 SBC çözme hakkı.
+- Free, Premium ve Elite'te galeri penceresi açılır ama "paketini yükselt" uyarısı çıkar; Elite Gallery kodunu doğrudan bu ekrandan girebilirsin.
+- Mevcut paketlerin SBC çözme hakları değişmedi: Free 10 · Premium 100 · Elite 200.
+
+## Kısayollar
+- Alt+S: açık SBC'yi çöz · Alt+X: paneli aç · Alt+G: FUT Galeri'yi aç / kapat (yeni)
+
+## Önemli
+- Galeri penceresindeki canlı fiyat, alım ve satışa koyma işlemleri EA transfer pazarını kullanır.
+  EA'nın kullanım koşulları otomatik alımı yasaklar; hesabın kısıtlanabilir. Ölçülü kullan.
+  SBC çözücünün kendisi transfer pazarına hiçbir istek göndermez.
+- Bu sürümle eklentiye yeni izinler eklendi; Chrome güncellemeden sonra onay isteyebilir.
+- Galeri penceresini ilk kez açmadan önce Web App sekmesini bir kez yenile.
+
 ## v1.9.0 — 2026-12-02
 
 deity's SBC Solver 1.9.0
