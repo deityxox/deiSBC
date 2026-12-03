@@ -1,5 +1,47 @@
 # Sürüm notları
 
+## v2.0.2 — 2026-12-03
+
+deity's SBC Solver for FC Web App — v2.0.1 · Çözücü güncellemesi
+
+## Daha güçlü çözücü: karmaşık SBC'ler artık çok daha kararlı
+Çok şartlı, zor kadro kurma görevlerinde "çözüm bulunamadı" hatası büyük ölçüde azaldı.
+- Kesin şartlar (ör. "11 Gümüş", "en fazla 0 nadir") daha aramaya başlamadan uygulanır; çözücü imkânsız kartlarla vakit kaybetmez.
+- Hedefli onarım: kimya, reyting, aynı lig / ulus / kulüp, farklı lig / kulüp sayısı ve "en az X oyuncu" şartlarından hangisi eksikse çözücü doğrudan onu düzeltecek kartı arar.
+- Aynı lig, ulus ya da kulüpten çok oyuncu isteyen görevlerde arama, kulübündeki en kalabalık gruplardan başlar.
+- Zor görevlerde çözücü pes etmeden önce arama süresini kendiliğinden uzatır (Hızlı ~3 sn · Normal ~8 sn · Derin ~20 sn'ye kadar).
+- Şartlara çok yaklaşan kadrolar son adımda tek tek kart değiştirilerek tamamlanır.
+- İç testlerde, çözümü kesin olarak var olan zor görevlerde başarı oranı %80'den %100'e çıktı.
+
+## Kimya şartı yoksa pozisyon önemsiz
+- Görevde kimya şartı (toplam kimya ya da oyuncu başı kimya) yoksa çözücü artık mevkilere bakmaz, doğrudan en ucuz kadroyu kurar.
+- Kartlar yine de maliyet değişmeden olabildiğince kendi mevkilerine dizilir.
+- Ayarlar → Çözüm → "Kimya şartlı görevlerde de pozisyonu yoksay" kimya şartı olan görevlerde de pozisyonu yoksaymayı zorlar.
+
+## Daha sade panel başlığı
+- Başlıkta yalnızca logo ve yanında "Web App bağlı" / "SBC algılandı" durumları kaldı; Galeri düğmesi ve paket rozeti kaldırıldı.
+- Galeri Alt+G ile açılmaya devam eder; lisans bilgilerin Ayarlar sekmesinde.
+- Kalan çözme hakkın her çözümden sonra Web App'in kendi bildirimiyle gösterilir.
+
+## Yeni: Konsept oyuncularla tamamlama
+Kulübünde 2-3 kart eksik kalıyorsa çözücü artık vazgeçmiyor:
+- Eksik kalan yerler için uygun konsept oyuncuları arar ve kadroyu onlarla tamamlar.
+- Panelde "🛒 Satın alınacak N konsept kart" bölümü çıkar; hangi kartları alman gerektiği ve tahmini maliyeti yazılır.
+- Konsept kart içeren çözümde "Gönder" düğmesi gizlenir; kartları alıp yeniden çözdüğünde kadro gönderilebilir hale gelir.
+- Ayarlar → Çözüm: "Konsept oyuncularla tamamla" (varsayılan açık) ve "En fazla konsept kart" (1-5, varsayılan 3).
+- Konsept arama yalnızca EA'nın konsept oyuncu listesini kullanır; transfer pazarına istek gönderilmez.
+
+## Yeni desteklenen şart türleri
+- İlk sahip oyuncular (First Owner)
+- Takas edilebilir / edilemez oyuncu şartları
+- TOTW / In-Form oyuncu sayısı
+- Kiralık oyuncu şartları
+- Reyting sayısı şartlarında "en fazla" ve "tam" seçenekleri artık doğru okunuyor.
+
+## Önemli
+- Konsept kartlar kulübünde olmadığı için çözümle birlikte otomatik satın alınmaz; listedeki kartları kendin alman gerekir.
+- Bu sürüm yeni izin istemez; güncellemeden sonra Web App sekmesini bir kez yenile.
+
 ## v2.0.1 — 2026-12-03
 
 deity's SBC Solver for FC Web App — v2.0.1 · Çözücü güncellemesi
