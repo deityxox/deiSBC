@@ -1,5 +1,18 @@
 # Sürüm notları
 
+## v2.0.3 — 2026-12-03
+
+deity's SBC Solver for FC Web App — v2.0.3 · Düzeltme
+
+## Görev şartları Web App'teki gibi yazılıyor
+- Paneldeki şart listesi artık Web App'in "Görev Şartları" bölümündeki yazıyı aynen kullanır.
+  Örnek: "Haftanın Takımı (TOTW): Min. 1 Oyuncu".
+- Önceden bazı şartlar "Nadirlik 3: Min. 1" gibi iç kodlarla görünüyordu. Çözücü doğru şarta göre çalışıyordu; yalnızca yazı farklıydı.
+- Web App'in şart listesi okunamazsa panel yine anlaşılır adlar kullanır: Haftanın Takımı (TOTW), Nadir, Icon.
+
+## Önemli
+- Bu sürüm yeni izin istemez; güncellemeden sonra Web App sekmesini bir kez yenile.
+
 ## v2.0.2 — 2026-12-03
 
 deity's SBC Solver for FC Web App — v2.0.1 · Çözücü güncellemesi
