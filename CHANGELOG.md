@@ -1,5 +1,22 @@
 # Sürüm notları
 
+## v2.0.4 — 2026-12-03
+
+deity's SBC Solver for FC Web App — v2.0.4 · Düzeltme
+
+## TOTW kartlar artık kendi fiyatlarıyla
+- TOTW (ve diğer özel) kartlar artık normal altın sürümünün değil, kendi sürümlerinin FUT.GG fiyatıyla gösterilir.
+- Çözücü önerisini de bu fiyata göre yapar.
+- "TOTW: Min. 1" gibi şartlarda konsept kart aranırken yalnızca gerçek TOTW sürümü seçilir; aynı oyuncunun normal sürümü TOTW sanılmaz.
+- FUT.GG'de fiyatı olmayan özel kartlar normal kart gibi değil, Ayarlar'daki özel kart çarpanıyla tahmin edilir.
+
+## Panel
+- Kadroda ve satın alma listesinde TOTW kartların yanında "TOTW" etiketi çıkar.
+- Fiyatın üzerine gelince hangi sürümün fiyatı olduğu (ör. "TOTW sürümü") ya da fiyatın tahmin olduğu yazar.
+
+## Önemli
+- Bu sürüm yeni izin istemez; güncellemeden sonra Web App sekmesini bir kez yenile.
+
 ## v2.0.3 — 2026-12-03
 
 deity's SBC Solver for FC Web App — v2.0.3 · Düzeltme
